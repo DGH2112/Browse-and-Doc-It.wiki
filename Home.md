@@ -6,19 +6,17 @@ This Embarcadero RAD Studio IDE plug-in allows you to document and browse your c
 
 The supported IDEs are as follows:
 
-<ul>
-  <li>Embarcadero RAD Studio XE4;</li>
-  <li>Embarcadero RAD Studio XE5;</li>
-   <li>Embarcadero RAD Studio XE6;</li>
-   <li>Embarcadero RAD Studio XE7;</li>
-   <li>Embarcadero RAD Studio XE8;</li>
-   <li>Embarcadero RAD Studio 10 Seattle;</li>
-   <li>Embarcadero RAD Studio 10.1 Berlin;</li>
-   <li>Embarcadero RAD Studio 10.2 Tokyo;</li>
-   <li>Embarcadero RAD Studio 10.3 Rio;</li>
-   <li>Embarcadero RAD Studio 10.4 Sydney;</li>
-   <li>Embarcadero RAD Studio 11.0 Alexandria.</li>
-</ul>
+* Embarcadero RAD Studio XE4;
+* Embarcadero RAD Studio XE5;
+* Embarcadero RAD Studio XE6;
+* Embarcadero RAD Studio XE7;
+* Embarcadero RAD Studio XE8;
+* Embarcadero RAD Studio 10 Seattle;
+* Embarcadero RAD Studio 10.1 Berlin;
+* Embarcadero RAD Studio 10.2 Tokyo;
+* Embarcadero RAD Studio 10.3 Rio;
+* Embarcadero RAD Studio 10.4 Sydney;
+* Embarcadero RAD Studio 11.0 Alexandria.
 
 Please refer to the article <a href="https://www.davidghoyle.co.uk/WordPress/?p=1232">Compiling and installing my experts and wizards...</a> for instructions on how to compile the code for the missing IDEs (you will need the <code>VirtualTreeView</code> components to compile this yourselves).
 
@@ -26,61 +24,46 @@ Please refer to the article <a href="https://www.davidghoyle.co.uk/WordPress/?p=
 
 <h3>Version 1.4a</h3>
 
-<ul>
-  <li>Fixed issues with backwards compatibility from RS 11.0 backwards due to new <code>TFrame</code> property <code>PixlesPerInch</code>.</li>
-</ul>
+* Fixed issues with backwards compatibility from RS 11.0 backwards due to new <code>TFrame</code> property <code>PixlesPerInch</code>.
 
 <h3>Version 1.4</h3>
 
-<ul>
-  <li>Updated for RAD Studio 11.0;</li>
-  <li>Browse and Doc It will not auto-update the date and version number in the module's header comment when the file is saved;</li>
-  <li>Added the ability to spell check resource string, constants and comments (including literals in the DFM files);</li>
-  <li>Numerous bug fixes (see the GitHub commit history).</li>
-</ul>
+* Updated for RAD Studio 11.0;
+* Browse and Doc It will not auto-update the date and version number in the module's header comment when the file is saved;
+* Added the ability to spell check resource string, constants and comments (including literals in the DFM files);
+* Numerous bug fixes (see the GitHub commit history).
 
 <h3>Version 1.3 Beta</h3>
 
-<ul>
-  <li>Module Metrics - The following metrics are available: Long Method, Long Parameter List, Long Variable List, Nested IF Depot, Method Cyclometric Complexity and Method Toxicity. These can appear in the Module Explorer but are also available in an Editor Sub View for each module or an Editor View for the whole project;</li>
-  <li>Module Checks - The following checks are available: Hard-Coded Integers, Hard Coded Numbers, Hard-Coded Strings, Unsorted Method, Use of WITH Statement, Use of GOTO statement, Empty EXCEPT Block, Empty FINALLY Block, Exception Eating, Empty THEN Block, Empty ELSE Block, Empty CASE Block, Empty FOR Block, Empty WHILE Block, Empty REPEAT Block, Empty BEGIN END Block, Empty Initialization Block, Empty Finalization Block, Empty Method and Missing CONST in Method Parameter. These can appear in the Module Explorer but are also available in an Editor Sub View for each module or an Editor View for the whole project;</li>
-  <li>Colour support for Special Tags - These can now be coloured to make them stand out in the Module Explorer;</li>
-  <li>Unicode Support - Fixed an issue with converting the editor code to Unicode;</li>
-  <li>Some 10.2/10.3 theming support has been added however the IDE.</li>
-</ul>
+* Module Metrics - The following metrics are available: Long Method, Long Parameter List, Long Variable List, Nested IF Depot, Method Cyclometric Complexity and Method Toxicity. These can appear in the Module Explorer but are also available in an Editor Sub View for each module or an Editor View for the whole project;
+* Module Checks - The following checks are available: Hard-Coded Integers, Hard Coded Numbers, Hard-Coded Strings, Unsorted Method, Use of WITH Statement, Use of GOTO statement, Empty EXCEPT Block, Empty FINALLY Block, Exception Eating, Empty THEN Block, Empty ELSE Block, Empty CASE Block, Empty FOR Block, Empty WHILE Block, Empty REPEAT Block, Empty BEGIN END Block, Empty Initialization Block, Empty Finalization Block, Empty Method and Missing CONST in Method Parameter. These can appear in the Module Explorer but are also available in an Editor Sub View for each module or an Editor View for the whole project;
+* Colour support for Special Tags - These can now be coloured to make them stand out in the Module Explorer;
+* Unicode Support - Fixed an issue with converting the editor code to Unicode;
+* Some 10.2/10.3 theming support has been added however the IDE.
 
 <h3>Version 1.2</h3>
 
-<ul>
-  <li>Updated the Special Tags to allow each to be configured as a fixed font and and have optional Syntax highlighting - these are reflected in the Module Explorer and hint windows;</li>
-  <li>Update the Errors, warnings, Hints and Documentation Conflicts to be optionally Syntax highlighted.</li>
-</ul>
+* Updated the Special Tags to allow each to be configured as a fixed font and and have optional Syntax highlighting - these are reflected in the Module Explorer and hint windows;
+* Update the Errors, warnings, Hints and Documentation Conflicts to be optionally Syntax highlighted.
 
 <h3>Version 1.1</h3>
 
-<ul>
-  <li>Update the Object Pascal parser to handle Generics, Anonymous Methods and Attributes;</li>
-  <li>Added the ability to filter the Module Explorer (just focus it and type a regular expression);</li>
-  <li>Added the ability to customise the plug-ins short-cuts;</li>
-  <li>Added the ability to customise the file extensions which are associated with the various parsers (BNF, DFM, OP, XML and INI).</li>
-</ul>
+* Update the Object Pascal parser to handle Generics, Anonymous Methods and Attributes;
+* Added the ability to filter the Module Explorer (just focus it and type a regular expression);
+* Added the ability to customise the plug-ins short-cuts;
+* Added the ability to customise the file extensions which are associated with the various parsers (BNF, DFM, OP, XML and INI).
 
 <h2>Installation</h2>
 
 Browse And Doc It is design to be loaded as a DLL expert. You can use GExperts' (<a href="https://www.gexperts.org/">https://www.gexperts.org/</a>) Experts Manager to do this, my <a href="https://www.davidghoyle.co.uk/WordPress/?page_id=1361">Multi-IDE Expert Manager</a> or follow the instructions below:
 
-<ul>
-  <li>From the Start menu select Run;</li>
-  <li>Enter <code>regedit</code> and press &lt;Enter&gt;;</li>
-  <li>Browse to the key <code>HKCU\Software\Embarcadero\BDS\22.0\</code> (change the path number for your IDE);</li>
-  <li>If there is no key called <code>Experts</code> then you will need to create one;</li>
-  <li>Under <code>Experts</code> create a new string as follows:
-  <ul>
-    <li><code>Key</code> = <code>BrowseAndDocItRS110</code>;</li>
-    <li><code>Value</code> = <code>Drive:\Path\BrowseAndDocItRS110.DLL</code>.</li>
-  </ul>
-  </li>
-</ul>
+* From the Start menu select Run;
+* Enter <code>regedit</code> and press &lt;Enter&gt;;
+* Browse to the key <code>HKCU\Software\Embarcadero\BDS\22.0\</code> (change the path number for your IDE);
+* If there is no key called <code>Experts</code> then you will need to create one;
+* Under <code>Experts</code> create a new string as follows:
+  * <code>Key</code> = <code>BrowseAndDocItRS110</code>;
+  * <code>Value</code> = <code>Drive:\Path\BrowseAndDocItRS110.DLL</code>.
 
 On reloading the IDE the IDE Experts should appear in the IDE.
 
@@ -138,7 +121,6 @@ This can be invokes using the keyboard stroke <strong>Ctrl+Shift+Alt+M</strong>.
 ![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/methodcomment.gif)
 
 Please note that in this example we are using pascal. Browse and Doc It will create comments appropriate to the language you are using if there is a supporting parser. See below for the parsers that are currently available.
-
 
 <h3>Insert Property Comment</h3>
 
@@ -336,6 +318,7 @@ The general option for Browse and Doc It are as follows (and are now categories)
 * Code Spelling Mistakes - .
 
 <h5>Types</h5>
+
 * Show Undocumented Types - Hide or shows a list of undocumented types found in the code being browsed.
 * Show Undocumented Records - Hide or shows a list of undocumented records found in the code being browsed.
 * Show Undocumented Objects - Hide or shows a list of undocumented objects found in the code being browsed.
@@ -405,34 +388,11 @@ Note: there is another specialised tag <code>@stopdocumentation</code> which if 
 
 There are 3 options for each tag the determine their behaviour in the system as follows:
 
-<table class="Commands" border="1">
-  <tbody>
-    <tr>
-      <th>Option</th>
-      <th>Description</th>
-    </tr>
-    <tr>
-      <td>Tree</td>
-      <td>This means that any of these tags found will be displayed in the module browser under a new heading based on Tag Name.</td>
-    </tr>
-    <tr>
-      <td>Expand</td>
-      <td>This means that this branch of the module explorer is always expand to display the item underneath.</td>
-    </tr>
-    <tr>
-      <td>Docs</td>
-      <td>This means that this tag will be output to the documentation.</td>
-    </tr>
-    <tr>
-      <td>Fixed</td>
-      <td>This means that this tag will use a fixed font (see Module Explorer options) to render the tag information in the tree.</td>
-</tr>
-    <tr>
-      <td>Syntax</td>
-      <td>This means that this tag will use syntax highlighting (see Module Explorer options) to render the tag information in the tree.</td>
-    </tr>
-  </tbody>
-</table>
+* Tree - This means that any of these tags found will be displayed in the module browser under a new heading based on Tag Name.
+* Expand - This means that this branch of the module explorer is always expand to display the item underneath.
+* Docs - This means that this tag will be output to the documentation.
+* Fixed - This means that this tag will use a fixed font (see Module Explorer options) to render the tag information in the tree.
+* Syntax - This means that this tag will use syntax highlighting (see Module Explorer options) to render the tag information in the tree.
 
 ![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/BADISpecialTags.png)
 
@@ -478,30 +438,9 @@ This page of the options allows you to configure which modules file extensions a
 
 Browse and Doc It comments must start and end with the following character sequences respectively for the following code types:
 
-<table class="Commands" border="1">
-  <tbody>
-    <tr>
-      <th>Code Type</th>
-      <th>Comment</th>
-    </tr>
-    <tr>
-      <td>Object Pascal</td>
-      <td>
-        <pre>(** Comment text... **)</pre> or <pre>{: Comment text... }</pre> or <pre>//: Comment text...</pre>
-      </td>
-    </tr>
-    <tr>
-      <td>Backus-Naur</td>
-      <td>
-        <pre>/** Comment text... **/</pre>
-      </td>
-    </tr>
-    <tr>
-      <td>Visual Basic</td>
-      <td>All comment lines must start with <pre>': Comment text...</pre></td>
-    </tr>
-  </tbody>
-</table>
+* Object Pascal - <code>(** Comment text... **)</code> or <code>{: Comment text... }</code> or <code>//: Comment text...</code>
+* Backus-Naur - <code>/** Comment text... **/</code>
+* Visual Basic - All comment lines must start with <code>': Comment text...</code>
 
 As you can see these are extensions of the standard block comment in a similar manner to that used by JavaDoc. I'll admit that the idea for this came from using Java and JavaDoc so a lot of the ideas here are very similar.
 
@@ -517,13 +456,11 @@ The documentation can support HTML tags which are passed through to the HTML doc
 
 Browse and Doc Now supports parsers for the following code:
 
-<ul>
-  <li>Object Pascal;</li>
-  <li>Borland/CodeGear DFM files (text only);</li>
-  <li>Backus-Naur Grammar;</li>
-  <li>XML;</li>
-  <li>INI Files.</li>
-</ul>
+* Object Pascal;
+* Borland/CodeGear DFM files (text only);
+* Backus-Naur Grammar;
+* XML;
+* INI Files.
 
 A number of the new parser (Backus-Naur and Eidolon MAP Files) have had IDE highlighter written for them as they do not exist in the IDE. Unfortunately, due to a bug (I believe) in the RAD Studio 2009 IDE, I haven't been able to code the automatic creation of an Editor Options for these highlighters so that they are simply just there for you if you open these types of files. In order for you to use these highlighters, you will need to manually create a new editor option set for code types with the appropriate extensions and assign the new highlighter to this set of options.
 
@@ -547,22 +484,8 @@ I've constructed this grammar from information on Wikipedia. I deliberately chos
 
 This parser supports 2 additional tags in the module header as follows:
 
-<table class="Commands" border="1">
-  <tbody>
-    <tr>
-      <th>Tag</th>
-      <th>Description</th>
-    </tr>
-    <tr>
-      <td>@usesemicolon</td>
-      <td>By default, the rules in this parser need to end with a line break. However, there are times when rules could do with being broken over separate lines (especially if they are complicated rules). In this case, this tag (with no extra information) will terminate the rules with a semi-colon</td>
-    </tr>
-    <tr>
-      <td>@goal</td>
-      <td>If your rules don't start with the rule &lt;Goal&gt;, then you can tell the parser to start at another named tag by using this tag followed by the name of the starting rule.</td>
-    </tr>
-  </tbody>
-</table>
+* @usesemicolon - By default, the rules in this parser need to end with a line break. However, there are times when rules could do with being broken over separate lines (especially if they are complicated rules). In this case, this tag (with no extra information) will terminate the rules with a semi-colon
+* @goal - If your rules don't start with the rule &lt;Goal&gt;, then you can tell the parser to start at another named tag by using this tag followed by the name of the starting rule.
 
 <h4>XML</h4>
 
