@@ -106,78 +106,22 @@ Any comments associated with a declaration or tag in the code can be shown in a 
 
 At the top of the module explorer is a small toolbar which allows you to switch on and off the scope of items to be displayed in the treeview. The icons are as follows:
 
-<table class="Commands" border="1">
-  <tbody>
-  <tr>
-    <th>Icon</th>
-    <th>Description</th>
-  </tr>
-  <tr>
-    <td>![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Local.gif)</td>
-    <td>Show or hide local elements.</td>
-  </tr>
-  <tr>
-    <td>![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Private.gif)</td>
-    <td>Show or hide private elements.</td>
-  </tr>
-  <tr>
-    <td>![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Protected.gif)</td>
-    <td>Show or hide protected elements.</td>
-  </tr>
-  <tr>
-    <td>![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Public.gif)</td>
-    <td>Show or hide public elements.</td>
-  </tr>
-  <tr>
-    <td>![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Published.gif)</td>
-    <td>Show or hide published elements.</td>
-  </tr>
-  <tr>
-    <td>![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Syntax.gif)</td>
-    <td>Enabled or disable the syntax highlighting.</td>
-  </tr>
-  <tr>
-    <td>![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/CommentHints.gif)</td>
-    <td>Enabled or diable showing the display of hint windows.</td>
-  </tr>
-  <tr>
-    <td>![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Conflicts.gif)</td>
-    <td>Show or hide documentation conflicts.</td>
-  </tr>
-  <tr>
-    <td>![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Errors.gif)</td>
-    <td>Show or hide errors.</td>
-  </tr>
-  <tr>
-    <td>![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Warnings.gif)</td>
-    <td>Show or hide warnings.</td>
-  </tr>
-  <tr>
-    <td>![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Hints.gif)</td>
-    <td>Show or hide hints.</td>
-  </tr>
-  <tr>
-    <td>![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Methods.gif)</td>
-    <td>Show or hide methods.</td>
-  </tr>
-  <tr>
-    <td>![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Properties.gif)</td>
-    <td>Show or hide properties.</td>
-  </tr>
-  <tr>
-    <td>![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Constants.gif)</td>
-    <td>Show or hide constants.</td>
-  </tr>
-  <tr>
-    <td>![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Variables.gif)</td>
-    <td>Show or hide variables.</td>
-  </tr>
-  <tr>
-    <td>![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Types.gif)</td>
-    <td>Show or hide types.</td>
-  </tr>
-  </tbody>
-</table>
+* ![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Local.gif) Show or hide local elements.
+* ![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Private.gif) Show or hide private elements.
+* ![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Protected.gif) Show or hide protected elements.
+* ![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Public.gif) Show or hide public elements.
+* ![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Published.gif) Show or hide published elements.
+* ![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Syntax.gif) Enabled or disable the syntax highlighting.
+* ![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/CommentHints.gif) Enabled or diable showing the display of hint windows.
+* ![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Conflicts.gif) Show or hide documentation conflicts.
+* ![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Errors.gif) Show or hide errors.
+* ![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Warnings.gif) Show or hide warnings.
+* ![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Hints.gif) Show or hide hints.
+* ![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Methods.gif) Show or hide methods.
+* ![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Properties.gif) Show or hide properties.
+* ![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Constants.gif) Show or hide constants.
+* ![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Variables.gif) Show or hide variables.
+* ![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/Types.gif) Show or hide types.
 
 Finally the browse allows the contents to be filtered. To filter the contents, make the browser have focus and type a regular expression as a search criteria.
 
