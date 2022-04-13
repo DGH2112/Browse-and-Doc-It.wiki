@@ -609,126 +609,106 @@ The special tag are tags which can be displayed in the documentation and module 
 
 Note: there is another specialised tag <code>@stopdocumentation</code> which if found in the module header comment will stop the documentation of all further conflict information. Additionally, If it is found in the method or property comment no documentation conflict checking will be undertaken for that method or property.
 
-<!-- GOT HERE EDITING... -->
-
 There are 3 options for each tag the determine their behaviour in the system as follows:
 
 <table class="Commands" border="1">
-<tbody>
-<tr>
-<th>Option</th>
-<th>Description</th>
+  <tbody>
+    <tr>
+      <th>Option</th>
+      <th>Description</th>
+    </tr>
+    <tr>
+      <td>Tree</td>
+      <td>This means that any of these tags found will be displayed in the module browser under a new heading based on Tag Name.</td>
+    </tr>
+    <tr>
+      <td>Expand</td>
+      <td>This means that this branch of the module explorer is always expand to display the item underneath.</td>
+    </tr>
+    <tr>
+      <td>Docs</td>
+      <td>This means that this tag will be output to the documentation.</td>
+    </tr>
+    <tr>
+      <td>Fixed</td>
+      <td>This means that this tag will use a fixed font (see Module Explorer options) to render the tag information in the tree.</td>
 </tr>
-<tr>
-<td>Tree</td>
-<td>This means that any of these tags found will be displayed in the module browser under a new heading based on Tag Name.</td>
-</tr>
-<tr>
-<td>Expand</td>
-<td>This means that this branch of the module explorer is always expand to display the item underneath.</td>
-</tr>
-<tr>
-<td>Docs</td>
-<td>This means that this tag will be output to the documentation.</td>
-</tr>
-<tr>
-<td>Fixed</td>
-<td>This means that this tag will use a fixed font (see Module Explorer options) to render the tag information in the tree.</td>
-</tr>
-<tr>
-<td>Syntax</td>
-<td>This means that this tag will use syntax highlighting (see Module Explorer options) to render the tag information in the tree.</td>
-</tr>
-</tbody>
+    <tr>
+      <td>Syntax</td>
+      <td>This means that this tag will use syntax highlighting (see Module Explorer options) to render the tag information in the tree.</td>
+    </tr>
+  </tbody>
 </table>
-<a href="https://www.davidghoyle.co.uk/WordPress/wp-content/uploads/2016/02/BADISpecialTags-1.png"><img class="alignnone size-full wp-image-1666" src="https://www.davidghoyle.co.uk/WordPress/wp-content/uploads/2016/02/BADISpecialTags-1.png" alt="" width="771" height="705" /></a>
 
-</div>
+![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/BADISpecialTags.png)
+
 <h4>Module Explorer</h4>
-<div class="Indent">
 
 These options allow you to configure the module browse to your liking. You can change the font name and size and determine the colours and styles of the syntax highlighted treeview. <em>Note: Not all the elements in the list are used by the parser for the treeview.</em>
 
 Additionally, the syntax highlighter settings here are used in the documentation, including the tree background colour.
 
-<a href="https://www.davidghoyle.co.uk/WordPress/wp-content/uploads/2016/02/BADIModuleExplorer-2.png"><img class="alignnone size-full wp-image-1667" src="https://www.davidghoyle.co.uk/WordPress/wp-content/uploads/2016/02/BADIModuleExplorer-2.png" alt="" width="771" height="705" /></a>
+![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/BADIModuleExplorer.png)
 
-</div>
 <h4>Code Browsing</h4>
-<div class="Indent">
 
 This option allows you to change the behaviour of the browser and editor interaction by specifying the position of the code and cursor when a node in the treeview is selected.
 
-<a href="https://www.davidghoyle.co.uk/WordPress/wp-content/uploads/2016/02/BADICodeBrowsing.png"><img class="alignnone size-full wp-image-1629" src="https://www.davidghoyle.co.uk/WordPress/wp-content/uploads/2016/02/BADICodeBrowsing.png" alt="" width="861" height="705" /></a>
+![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/BADICodeBrowsing.png)
 
-</div>
 <h4>Exclude Doc Files</h4>
-<div class="Indent">
 
 This is a simple list of path/filename patterns which should they exist in the files path and /or name (in both browsing and documenting) will cause Browse and Doc It not to display documentation conflicts should there be any found. This is useful for libraries of other peoples code you don't wish to document. The pattern match use only a single character asterisk (*) to match one or more characters similar to DOS filename wildcards.
 
-<a href="https://www.davidghoyle.co.uk/WordPress/wp-content/uploads/2016/02/BADIExcludedDocuments.png"><img class="alignnone size-full wp-image-1631" src="https://www.davidghoyle.co.uk/WordPress/wp-content/uploads/2016/02/BADIExcludedDocuments.png" alt="" width="861" height="705" /></a>
+![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/BADIExcludedDocuments.png)
 
-</div>
 <h4>Method Descriptions</h4>
-<div class="Indent">
 
 This is a list of pattens which are checked against method names and if the pattern matches, the description is automatically inserted for the method comment with the cursor being placed at the cursor marker position (a pipe sign).
 
-<a href="https://www.davidghoyle.co.uk/WordPress/wp-content/uploads/2016/02/BADIMethodDescriptions.png"><img class="alignnone size-full wp-image-1633" src="https://www.davidghoyle.co.uk/WordPress/wp-content/uploads/2016/02/BADIMethodDescriptions.png" alt="" width="861" height="705" /></a>
+![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/BADIMethodDescriptions.png)
 
-</div>
 <h4>Menu Shortcuts</h4>
-<div class="Indent">
 
 Here you can modify the keyboard shortcuts for the Browse and Doc It menu items.
 
-<a href="https://www.davidghoyle.co.uk/WordPress/wp-content/uploads/2016/02/BADIActionShortcuts.png"><img class="alignnone size-full wp-image-1628" src="https://www.davidghoyle.co.uk/WordPress/wp-content/uploads/2016/02/BADIActionShortcuts.png" alt="" width="861" height="705" /></a>
+![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/BADIActionShortcuts.png)
 
-</div>
 <h4>Module Extensions</h4>
-<div class="Indent">
 
 This page of the options allows you to configure which modules file extensions are associated with the parsers and displayed in the module explorer.
 
-<a href="https://www.davidghoyle.co.uk/WordPress/wp-content/uploads/2016/02/BADIModuleExtensions.png"><img class="alignnone size-full wp-image-1635" src="https://www.davidghoyle.co.uk/WordPress/wp-content/uploads/2016/02/BADIModuleExtensions.png" alt="" width="861" height="705" /></a>
+![](https://github.com/DGH2112/Browse-and-Doc-It/blob/Development/Images/BADIModuleExtensions.png)
 
-</div>
-</div>
 <h3>Pascal Doc Comment Format</h3>
-<div class="Indent">
 
 Browse and Doc It comments must start and end with the following character sequences respectively for the following code types:
+
 <table class="Commands" border="1">
-<tbody>
-<tr>
-<th>Code Type</th>
-<th>Comment</th>
-</tr>
-<tr>
-<td>Object Pascal</td>
-<td>
-<pre>(** Comment text... **)</pre>
-or
-<pre>{: Comment text... }</pre>
-or
-<pre>//: Comment text...</pre>
-</td>
-</tr>
-<tr>
-<td>Backus-Naur</td>
-<td>
-<pre>/** Comment text... **/</pre>
-</td>
-</tr>
-<tr>
-<td>Visual Basic</td>
-<td>All comment lines must start with
-<pre>': Comment text...</pre>
-</td>
-</tr>
-</tbody>
+  <tbody>
+    <tr>
+      <th>Code Type</th>
+      <th>Comment</th>
+    </tr>
+    <tr>
+      <td>Object Pascal</td>
+      <td>
+        <pre>(** Comment text... **)</pre> or <pre>{: Comment text... }</pre> or <pre>//: Comment text...</pre>
+      </td>
+    </tr>
+    <tr>
+      <td>Backus-Naur</td>
+      <td>
+        <pre>/** Comment text... **/</pre>
+      </td>
+    </tr>
+    <tr>
+      <td>Visual Basic</td>
+      <td>All comment lines must start with <pre>': Comment text...</pre></td>
+    </tr>
+  </tbody>
 </table>
+
 As you can see these are extensions of the standard block comment in a similar manner to that used by JavaDoc. I'll admit that the idea for this came from using Java and JavaDoc so a lot of the ideas here are very similar.
 
 Tags in Browse and Doc It are like those in JavaDoc but are in 3 categories. The first category are special tags that are summaries in groups - these have previously been described in the Options section above.
@@ -739,69 +719,57 @@ The third type of tags are any single word starting with the @ character. These 
 
 The documentation can support HTML tags which are passed through to the HTML documentation.
 
-</div>
 <h3>Parsers</h3>
-<div class="Indent">
 
 Browse and Doc Now supports parsers for the following code:
+
 <ul>
- 	<li>Object Pascal;</li>
- 	<li>Borland/CodeGear DFM files (text only);</li>
- 	<li>Backus-Naur Grammar;</li>
- 	<li>XML;</li>
- 	<li>Eidolon MAP Files;</li>
- 	<li>Eidolon Schematic Diagram Files;</li>
- 	<li>INI Files.</li>
+  <li>Object Pascal;</li>
+  <li>Borland/CodeGear DFM files (text only);</li>
+  <li>Backus-Naur Grammar;</li>
+  <li>XML;</li>
+  <li>INI Files.</li>
 </ul>
+
 A number of the new parser (Backus-Naur and Eidolon MAP Files) have had IDE highlighter written for them as they do not exist in the IDE. Unfortunately, due to a bug (I believe) in the RAD Studio 2009 IDE, I haven't been able to code the automatic creation of an Editor Options for these highlighters so that they are simply just there for you if you open these types of files. In order for you to use these highlighters, you will need to manually create a new editor option set for code types with the appropriate extensions and assign the new highlighter to this set of options.
 
 <em>You will find Backus-Naur grammar files (*.bnf) under the <code>\Documenation</code> of the source files which describe the grammar capabilities of these parsers.</em>
+
 <h4>Object Pascal</h4>
-<div class="Indent">
 
 This highlighter is hooked to the file extensions <em>PAS</em>, <em>DPR</em> and <em>DPK</em>.
 
 This parser has been updated to include most of the new language features from Delphi 2009 including however methods in records, generics and anonymous methods and attributes.
 
-</div>
 <h4>Borland/CodeGear DFM Files (text only)</h4>
-<div class="Indent">
 
 This highlighter is hooked to the file extension <em>DFM</em>. Note: this parser will only work with the text versions of the DFM files, you will need to convert older binary files to text if you wish to browse the DFM files.
 
-</div>
 <h4>Backus-Naur</h4>
-<div class="Indent">
 
 This highlighter is hooked to the file extension <em>BNF</em>.
 
 I've constructed this grammar from information on Wikipedia. I deliberately chose to put the rule names in the HTML tag style element as this made the parsing easier. To understand the grammar required to write more Backus-Naur grammars please refer to the Backus-Naour Grammer.bnf file included in the source files.
 
 This parser supports 2 additional tags in the module header as follows:
+
 <table class="Commands" border="1">
-<tbody>
-<tr>
-<th>Tag</th>
-<th>Description</th>
-</tr>
-<tr>
-<td>@usesemicolon</td>
-<td>By default, the rules in this parser need to end with a line break. However, there are times when rules could do with being broken over separate lines (especially if they are complicated rules). In this case, this tag (with no extra information) will terminate the rules with a semi-colon</td>
-</tr>
-<tr>
-<td>@goal</td>
-<td>If your rules don't start with the rule &lt;Goal&gt;, then you can tell the parser to start at another named tag by using this tag followed by the name of the starting rule.</td>
-</tr>
-</tbody>
+  <tbody>
+    <tr>
+      <th>Tag</th>
+      <th>Description</th>
+    </tr>
+    <tr>
+      <td>@usesemicolon</td>
+      <td>By default, the rules in this parser need to end with a line break. However, there are times when rules could do with being broken over separate lines (especially if they are complicated rules). In this case, this tag (with no extra information) will terminate the rules with a semi-colon</td>
+    </tr>
+    <tr>
+      <td>@goal</td>
+      <td>If your rules don't start with the rule &lt;Goal&gt;, then you can tell the parser to start at another named tag by using this tag followed by the name of the starting rule.</td>
+    </tr>
+  </tbody>
 </table>
-</div>
+
 <h4>XML</h4>
-<div class="Indent">
 
 This highlighter is hooked to the file extensions <em>XML</em>, XSD, <em>HTML</em>, HTM and DTD.
-
-<h4>Eidolon MAP Files</h4>
-
-This highlighter is hooked to the file extension <em>map</em>.
-
-This is a parser for the D'Sparil, Korax and Eidolon planning tool kits. This will not be useful until Eidolon is code.
