@@ -253,295 +253,145 @@ The general option for Browse and Doc It are as follows (and are now categories)
 
 <h5>General</h5>
 
-<table class="Commands" border="1">
-  <tbody>
-    <tr>
-      <th>Options</th>
-      <th>Description</th>
-    </tr>
-    <tr>
-      <td>Draw Syntax Highlighted Module Explorer</td>
-      <td>Enabled or disables the syntax highlighting of the module explorer tree view.</td>
-    </tr>
-    <tr>
-      <td>Show comments in the hints</td>
-      <td>Enabled or disables the display of hint windows showing the comments associated with the element in the tree view the mouse is over.</td>
-    </tr>
-  </tbody>
-</table>
+* Draw Syntax Highlighted Module Explorer - Enabled or disables the syntax highlighting of the module explorer tree view.
+* Show comments in the hints - Enabled or disables the display of hint windows showing the comments associated with the element in the tree view the mouse is over.
+* Show Child Count in Titles - This option show the number of child nodes after the node title.
+* Follow the Editor Cursor - This option will make the module explorer automatically select the relative element associated with where the cursor is in the editor.
+* Show Documentation Issues Totals in the Code Editor - This options displays a floating summary of issues in your code in either the top right or bottom right corner of the editor.
+* Automatically update the module date on saving - This option will automatically update the date in the @Date tag of a module summary comment.
+* Automatically update the module version on saving - This option will automatically update the version in the @Version tag of a module summary comments.
 
-<h5>Errors, Warnings, Hints and Conflicts</h5>
+<h5>Errors</h5>
 
-<table class="Commands" border="1">
-  <tbody>
-    <tr>
-      <th>Options</th>
-      <th>Description</th>
-    </tr>
-    <tr>
-      <td>Show Module Errors</td>
-      <td>Hides or shows the errors found in the code currently being browsed.</td>
-     </tr>
-     <tr>
-       <td>Show Module Warnings</td>
-       <td>Hides or shows the warnings found in the code currently being browsed.</td>
-     </tr>
-     <tr>
-       <td>Show Module Hints</td>
-       <td>Hides or shows the hints found in the code currently being browsed.</td>
-     </tr>
-     <tr>
-       <td>Show Documentation Conflicts</td>
-       <td>Hides or shows the documentation conflicts found in the code currently being browsed.</td>
-     </tr>
-     <tr>
-       <td>Syntax Highlight Module Errors</td>
-       <td>Enables or disables syntax highlighting of the module errors.</td>
-     </tr>
-     <tr>
-       <td>Syntax Highlight Module Warnings</td>
-       <td>Enables or disables syntax highlighting of the module warnings.</td>
-     </tr>
-     <tr>
-       <td>Syntax Highlight Module Hints</td>
-       <td>Enables or disables syntax highlighting of the module hints.</td>
-     </tr>
-     <tr>
-       <td>Syntax Highlight Documentation Conflicts</td>
-       <td>Enables or disables syntax highlighting of the module document conflicts.</td>
-     </tr>
-  </tbody>
-</table>
+* Show Module Errors - Hides or shows the errors found in the code currently being browsed.
+* Automatically Expand Errors - .
+* Syntax Highlight Module Errors - Enables or disables syntax highlighting of the module errors.
+* Show Error Icons in the Code Error - .
+* Show Error Messages in the Code Editor - .
+* Show IDE Errors in the Module Explorer - .
+
+<h5>Warnings</h5>
+
+* Show Module Warnings - Hides or shows the warnings found in the code currently being browsed.
+* Automatically Expand Warnings - .
+* Syntax Highlight Module Warnings - Enables or disables syntax highlighting of the module warnings.
+* Show Warning Icons in the Code Error - .
+* Show Warning Messages in the Code Editor - .
+
+<h5>Hints</h5>
+
+* Show Module Hints - Hides or shows the hints found in the code currently being browsed.
+* Automatically Expand Hints - .
+* Syntax Highlight Module Hints - Enables or disables syntax highlighting of the module hints.
+* Show Hint Icons in the Code Error - .
+* Show Hint Messages in the Code Editor - .
+
+<h5>Conflicts</h5>
+
+* Show Documentation Conflicts - Hides or shows the documentation conflicts found in the code currently being browsed.
+* Automatically Expand Documentation Conflicts - .
+* Syntax Highlight Documentation Conflicts - Enables or disables syntax highlighting of the module document conflicts.
+* Show Documentation Conflict Icons in the Code Error - .
+* Show Documentation Conflict Messages in the Code Editor - .
+
+<h5>Checks</h5>
+
+* Show Module Checks - Hides or shows the module checks found in the code currently being browsed.
+* Automatically Expand Module Checks - .
+* Syntax Highlight Module Checks - Enables or disables syntax highlighting of the module checks.
+* Show MOdule Checks Icons in the Code Error - .
+* Show Module Checks Messages in the Code Editor - .
+
+<h5>Metrics</h5>
+
+* Show Module Metrics - Hides or shows the module metrics found in the code currently being browsed.
+* Automatically Expand Module Metrics - .
+* Syntax Highlight Module Metrics - Enables or disables syntax highlighting of the module checks.
+* Show Module Metrics Icons in the Code Error - .
+* Show Module Metrics Messages in the Code Editor - .
+
+<h5>Spelling</h5>
+
+* Show Module Spelling Mistakes - Hides or shows the module spelling mistakes found in the code currently being browsed.
+* Automatically Expand Module Spelling Mistakes - .
+* Syntax Highlight Module Spelling Mistakes - Enables or disables syntax highlighting of the module spelling mistakes.
+* Automatically Hide Spelling Mistakes with no issues in the Editor Views
+* Show Module Spelling Mistakes Icons in the Code Error - .
+* Show Module Spelling Mistakes Messages in the Code Editor - .
+* Spell check the main comment text - .
+* Spell check @precon and @postcon tags in comments - .
+* Spell check resource strings - .
+* Spell check constants - .
+* Spell check string literals - .
+* Spell check DFM string literals - .
+
+<h5>Do Not Follow Edit IF...</h5>
+
+* Errors - .
+* Warnings - .
+* Hints - .
+* Documentation Conflicts - .
+* Code Checks - .
+* Code Metrics - .
+* Code Spelling Mistakes - .
 
 <h5>Types</h5>
-
-<table class="Commands" border="1">
-  <tbody>
-    <tr>
-      <th>Options</th>
-      <th>Description</th>
-    </tr>
-    <tr>
-      <td>Show Undocumented Types</td>
-      <td>Hide or shows a list of undocumented types found in the code being browsed.</td>
-    </tr>
-    <tr>
-      <td>Show Undocumented Records</td>
-      <td>Hide or shows a list of undocumented records found in the code being browsed.</td>
-    </tr>
-    <tr>
-      <td>Show Undocumented Objects</td>
-      <td>Hide or shows a list of undocumented objects found in the code being browsed.</td>
-    </tr>
-    <tr>
-      <td>Show Undocumented Classes</td>
-      <td>Hide or shows a list of undocumented classes found in the code being browsed.</td>
-    </tr>
-    <tr>
-      <td>Show Undocumented Interfaces</td>
-      <td>Hide or shows a list of undocumented interfaces found in the code being browsed.</td>
-    </tr>
-    <tr>
-      <td>Show Undocumented Variables</td>
-      <td>Hide or shows a list of undocumented variables found in the code being browsed.</td>
-    </tr>
-    <tr>
-      <td>Show Undocumented Constants</td>
-      <td>Hide or shows a list of undocumented constants found in the code being browsed.</td>
-    </tr>
-    <tr>
-      <td>Show Undocumented Fields</td>
-      <td>Hide or shows a list of undocumented fields found in the code being browsed.</td>
-    </tr>
-    <tr>
-      <td>Show Undocumented Class Types, Vars and Consts</td>
-      <td>Hide or shows a list of undocumented class types, variables and constants found in the code being browsed.</td>
-    </tr>
-  </tbody>
-</table>
+* Show Undocumented Types - Hide or shows a list of undocumented types found in the code being browsed.
+* Show Undocumented Records - Hide or shows a list of undocumented records found in the code being browsed.
+* Show Undocumented Objects - Hide or shows a list of undocumented objects found in the code being browsed.
+* Show Undocumented Classes - Hide or shows a list of undocumented classes found in the code being browsed.
+* Show Undocumented Interfaces - Hide or shows a list of undocumented interfaces found in the code being browsed.
+* Show Undocumented Variables - Hide or shows a list of undocumented variables found in the code being browsed.
+* Show Undocumented Constants - Hide or shows a list of undocumented constants found in the code being browsed.
+* Show Undocumented Fields - Hide or shows a list of undocumented fields found in the code being browsed.
+* Show Undocumented Class Types, Vars and Consts - Hide or shows a list of undocumented class types, variables and constants found in the code being browsed.
 
 <h5>Module</h5>
 
-<table class="Commands" border="1">
-  <tbody>
-    <tr>
-      <th>Options</th>
-      <th>Description</th>
-    </tr>
-    <tr>
-      <td>Show Undocumented Module</td>
-      <td>Hide or show whether there is a missing module documentation comment.</td>
-    </tr>
-    <tr>
-      <td>Show Missing Module Date</td>
-      <td>Hide or show whether there is a missing module documentation date tag.</td>
-    </tr>
-    <tr>
-      <td>Show Check Module Date</td>
-      <td>Hide or show whether there is a invalid or incorrect module documentation date tag.</td>
-    </tr>
-    <tr>
-      <td>Show Missing Module Version</td>
-      <td>Hide or show whether there is a missing module documentation version tag.</td>
-    </tr>
-    <tr>
-      <td>Show Missing Module Author</td>
-      <td>Hide or show whether there is a missing module documentation author tag.</td>
-    </tr>
-  </tbody>
-</table>
+* Show Undocumented Module - Hide or show whether there is a missing module documentation comment.
+* Show Missing Module Date - Hide or show whether there is a missing module documentation date tag.
+* Show Check Module Date - Hide or show whether there is a invalid or incorrect module documentation date tag.
+* Show Missing Module Version - Hide or show whether there is a missing module documentation version tag.
+* Show Missing Module Author - Hide or show whether there is a missing module documentation author tag.
 
 <h5>Methods</h5>
 
-<table class="Commands" border="1">
-  <tbody>
-    <tr>
-      <th>Options</th>
-      <th>Description</th>
-    </tr>
-    <tr>
-      <td>Show Missing Method Documentation</td>
-      <td>Hide or show all documentation conflicts associated with methods.</td>
-    </tr>
-    <tr>
-      <td>Show Missing Method Documentation Description</td>
-      <td>Hide or show missing method documentation conflicts.</td>
-    </tr>
-    <tr>
-      <td>Show Different Method Parameter Count</td>
-      <td>Hide or show documentation conflicts where the number of comment parameters is different from the associated method.</td>
-    </tr>
-    <tr>
-      <td>Show Undocumented Method Parameters</td>
-      <td>Hide or show documentation conflicts where there are missing parameters in the comment.</td>
-    </tr>
-    <tr>
-      <td>Show Incorrect Method Parameter Type</td>
-      <td>Hide or show documentation conflicts where the type of comment parameters is different from the associated method.</td>
-    </tr>
-    <tr>
-      <td>Show Undocumented Method Return</td>
-      <td>Hide or show documentation conflicts where the comment return is missing.</td>
-    </tr>
-    <tr>
-      <td>Show Incorrect Method Return Type</td>
-      <td>Hide or show documentation conflicts where the type of comment return is different from the associated method.</td>
-    </tr>
-    <tr>
-      <td>Show Missing Method Pre-Conditions</td>
-      <td>Hide or show documentation conflicts related to missing precondition documentation tags.</td>
-    </tr>
-    <tr>
-      <td>Show Missing Method Post-Conditions</td>
-      <td>Hide or show documentation conflicts related to missing postcondition documentation tags.</td>
-    </tr>
-  </tbody>
-</table>
+* Show Missing Method Documentation - Hide or show all documentation conflicts associated with methods.
+* Show Missing Method Documentation Description - Hide or show missing method documentation conflicts.
+* Show Different Method Parameter Count - Hide or show documentation conflicts where the number of comment parameters is different from the associated method.
+* Show Undocumented Method Parameters - Hide or show documentation conflicts where there are missing parameters in the comment.
+* Show Incorrect Method Parameter Type - Hide or show documentation conflicts where the type of comment parameters is different from the associated method.
+* Show Undocumented Method Return - Hide or show documentation conflicts where the comment return is missing.
+* Show Incorrect Method Return Type - Hide or show documentation conflicts where the type of comment return is different from the associated method.
+* Show Missing Method Pre-Conditions - Hide or show documentation conflicts related to missing precondition documentation tags.
+* Show Missing Method Post-Conditions - Hide or show documentation conflicts related to missing postcondition documentation tags.
 
 <h5>Properties</h5>
 
-<table class="Commands" border="1">
-  <tbody>
-    <tr>
-      <th>Options</th>
-      <th>Description</th>
-    </tr>
-    <tr>
-      <td>Show Missing Property Documentation</td>
-      <td>Hide or show all documentation conflicts associated with properties.</td>
-    </tr>
-    <tr>
-      <td>Show Missing Property Documentation Description</td>
-      <td>Hide or show missing property documentation conflicts.</td>
-    </tr>
-    <tr>
-      <td>Show Different Property Parameter Count</td>
-      <td>Hide or show documentation conflicts where the number of comment parameters is different from the associated property.</td>
-    </tr>
-    <tr>
-      <td>Show Undocumented Property Parameter</td>
-      <td>Hide or show documentation conflicts where there are missing parameters in the comment.</td>
-    </tr>
-    <tr>
-      <td>Show Incorrect Property Parameter Type</td>
-      <td>Hide or show documentation conflicts where the type of comment parameters is different from the associated property.</td>
-    </tr>
-    <tr>
-      <td>Show Undocumented Property Return Type</td>
-      <td>Hide or show documentation conflicts where the comment return is missing.</td>
-    </tr>
-    <tr>
-      <td>Show Incorrect Property Return Type</td>
-      <td>Hide or show documentation conflicts where the type of comment return is different from the associated property.</td>
-    </tr>
-    <tr>
-      <td>Show Missing Property Pre-Conditions</td>
-      <td>Hide or show documentation conflicts related to missing precondition documentation tags.</td>
-    </tr>
-    <tr>
-      <td>Show Missing Property Post-Conditions</td>
-      <td>Hide or show documentation conflicts related to missing postcondition documentation tags.</td>
-    </tr>
-  </tbody>
-</table>
+* Show Missing Property Documentation - Hide or show all documentation conflicts associated with properties.
+* Show Missing Property Documentation Description - Hide or show missing property documentation conflicts.
+* Show Different Property Parameter Count - Hide or show documentation conflicts where the number of comment parameters is different from the associated property.
+* Show Undocumented Property Parameter - Hide or show documentation conflicts where there are missing parameters in the comment.
+* Show Incorrect Property Parameter Type - Hide or show documentation conflicts where the type of comment parameters is different from the associated property.
+* Show Undocumented Property Return Type - Hide or show documentation conflicts where the comment return is missing.
+* Show Incorrect Property Return Type - Hide or show documentation conflicts where the type of comment return is different from the associated property.
+* Show Missing Property Pre-Conditions - Hide or show documentation conflicts related to missing precondition documentation tags.
+* Show Missing Property Post-Conditions - Hide or show documentation conflicts related to missing postcondition documentation tags.
 
 <h5>Initialization / |Finalization</h5>
 
-<table class="Commands" border="1">
-  <tbody>
-    <tr>
-      <th>Options</th>
-      <th>Description</th>
-    </tr>
-    <tr>
-      <td>Show Missing Initialization Comments</td>
-      <td>Hide or show documentation conflicts related to missing initialization comments.</td>
-    </tr>
-    <tr>
-      <td>Show Missing Finalization Comments</td>
-      <td>Hide or show documentation conflicts related to missing finalization comments.</td>
-    </tr>
-  </tbody>
-</table>
+* Show Missing Initialization Comments - Hide or show documentation conflicts related to missing initialization comments.
+* Show Missing Finalization Comments - Hide or show documentation conflicts related to missing finalization comments.
 
 <h5>Miscellaneous</h5>
 
-<table class="Commands" border="1">
-  <tbody>
-    <tr>
-      <th>Options</th>
-      <th>Description</th>
-    </tr>
-    <tr>
-      <td>Show the origin method of the Parser error</td>
-      <td>Hide or show the source parser method of the errors, warnings and hints in the module explorer. These are shown in square brackets at the end of the message.</td>
-    </tr>
-    <tr>
-      <td>Show all unreferenced symbols</td>
-      <td>If the parser provide this information, all unreferenced symbols local and private symbols in the code are show as hints.</td>
-    </tr>
-    <tr>
-      <td>Show performance counters in the status bar of the module explorer</td>
-      <td>Hide or show the performance counters for the various stages of the parsing process in the module explorer status bar. This is a debugging option.</td>
-    </tr>
-    <tr>
-      <td>Show performance counters in the documentation summary</td>
-      <td>Hide or show the performance counters for the various stages of the parsing process in the documentation summary table. This is a debugging option.</td>
-    </tr>
-    <tr>
-      <td>Strict evaluation of constant expressions</td>
-      <td>This options when enabled will try to evaluate constant expressions strictly according to the types provided. This may show errors when different types are combined in the expression, so you may need to switch this option off for you coding style.</td>
-    </tr>
-    <tr>
-      <td>Show missing VB/VBA exception warnings</td>
-      <td>Hide of show warnings related to exception handling in Visual basic files. This is only of use if you use my Exception framework for VB/VBA. See the VB Parsing information below for more information on this framework.</td>
-    </tr>
-    <tr>
-      <td>Add Pre and Post Conditions to Comments</td>
-      <td>Enables ot disable the creation of pre and post tags in method and property comments when the are created by the IDE.</td>
-    </tr>
-  </tbody>
-</table>
+* Show the origin method of the Parser error - Hide or show the source parser method of the errors, warnings and hints in the module explorer. These are shown in square brackets at the end of the message.
+* Show all unreferenced symbols - If the parser provide this information, all unreferenced symbols local and private symbols in the code are show as hints.
+* Show performance counters in the status bar of the module explorer - Hide or show the performance counters for the various stages of the parsing process in the module explorer status bar. This is a debugging option.
+* Show performance counters in the documentation summary - Hide or show the performance counters for the various stages of the parsing process in the documentation summary table. This is a debugging option.
+* Strict evaluation of constant expressions - This options when enabled will try to evaluate constant expressions strictly according to the types provided. This may show errors when different types are combined in the expression, so you may need to switch this option off for you coding style.
+* Show missing VB/VBA exception warnings - Hide of show warnings related to exception handling in Visual basic files. This is only of use if you use my Exception framework for VB/VBA. See the VB Parsing information below for more information on this framework.
+* Add Pre and Post Conditions to Comments - Enables ot disable the creation of pre and post tags in method and property comments when the are created by the IDE.
 
 The refresh interval is the interval in milliseconds from the last edit or cursor movement after which the module explorer is refreshed.
 
